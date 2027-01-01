@@ -1,0 +1,23 @@
+# Large checkpoints and datasets live on Hugging Face Hub
+outputs/
+datasets/
+checkpoints/
+*.safetensors
+*.mjb
+*.npz
+*.mp4
+*.png
+*.gif
+!docs/assets/*.png
+!docs/assets/*.svg
+!docs/results/videos/*.mp4
+!docs/results/videos/*.gif
+
+# Local workspace notes and environments
+AGENTS.md
+PLAN.md
+STAGE*.md
+.venv*/
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT

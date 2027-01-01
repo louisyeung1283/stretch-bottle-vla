@@ -1,0 +1,38 @@
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[CHAIN4 01/15] e000_lower_69mm   open=1 ret=1 place=0 close=0 ALL4=0 steps=1566 (171.9s)
+[CHAIN4 02/15] e001_middle_65mm  open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (368.1s)
+[CHAIN4 03/15] e002_upper_62mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (363.0s)
+[CHAIN4 04/15] e003_lower_61mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=1765 (190.5s)
+[CHAIN4 05/15] e004_middle_63mm  open=1 ret=0 place=0 close=0 ALL4=0 steps=2001 (219.3s)
+[CHAIN4 06/15] e005_upper_64mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=1247 (136.7s)
+[CHAIN4 07/15] e006_lower_62mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (366.0s)
+[CHAIN4 08/15] e007_middle_55mm  open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (366.2s)
+[CHAIN4 09/15] e008_upper_56mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=2181 (244.0s)
+[CHAIN4 10/15] e009_lower_61mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=1773 (194.8s)
+[CHAIN4 11/15] e010_middle_50mm  open=1 ret=0 place=0 close=0 ALL4=0 steps=2418 (262.7s)
+[CHAIN4 12/15] e011_upper_66mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (365.5s)
+[CHAIN4 13/15] e012_lower_52mm   open=1 ret=1 place=0 close=0 ALL4=0 steps=2423 (271.5s)
+[CHAIN4 14/15] e013_middle_70mm  open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (356.8s)
+[CHAIN4 15/15] e014_upper_66mm   open=1 ret=0 place=0 close=0 ALL4=0 steps=3430 (356.8s)
+CHAIN4 SUMMARY: {
+  "mode": "chain4",
+  "instruction": "Open the fridge, put the blue bottle upright on the counter, and close the fridge door.",
+  "plan": [
+    "open_fridge",
+    "retrieve_bottle",
+    "place_counter",
+    "close_fridge"
+  ],
+  "episodes": 15,
+  "door_opened": 15,
+  "retrieved": 2,
+  "placed": 0,
+  "door_closed": 0,
+  "full_4skill_success": 0,
+  "full_4skill_rate": 0.0
+}

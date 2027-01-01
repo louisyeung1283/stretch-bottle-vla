@@ -1,0 +1,346 @@
+{
+  "open_fridge": {
+    "episodes": 15,
+    "success": 15,
+    "rate": 1.0,
+    "rows": [
+      {
+        "id": "e000_lower_69mm",
+        "shelf": "lower",
+        "diameter_mm": 69,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 91.64,
+        "bottle_tilt_deg": 0.0,
+        "steps": 334,
+        "wall_s": 35.9
+      },
+      {
+        "id": "e001_middle_65mm",
+        "shelf": "middle",
+        "diameter_mm": 65,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 357,
+        "wall_s": 36.7
+      },
+      {
+        "id": "e002_upper_62mm",
+        "shelf": "upper",
+        "diameter_mm": 62,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 349,
+        "wall_s": 34.9
+      },
+      {
+        "id": "e003_lower_61mm",
+        "shelf": "lower",
+        "diameter_mm": 61,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 82.29,
+        "bottle_tilt_deg": 0.0,
+        "steps": 305,
+        "wall_s": 29.7
+      },
+      {
+        "id": "e004_middle_63mm",
+        "shelf": "middle",
+        "diameter_mm": 63,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 723,
+        "wall_s": 72.2
+      },
+      {
+        "id": "e005_upper_64mm",
+        "shelf": "upper",
+        "diameter_mm": 64,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 648,
+        "wall_s": 65.3
+      },
+      {
+        "id": "e006_lower_62mm",
+        "shelf": "lower",
+        "diameter_mm": 62,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.51,
+        "bottle_tilt_deg": 0.0,
+        "steps": 339,
+        "wall_s": 32.8
+      },
+      {
+        "id": "e007_middle_55mm",
+        "shelf": "middle",
+        "diameter_mm": 55,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 90.15,
+        "bottle_tilt_deg": 0.0,
+        "steps": 372,
+        "wall_s": 36.5
+      },
+      {
+        "id": "e008_upper_56mm",
+        "shelf": "upper",
+        "diameter_mm": 56,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 89.84,
+        "bottle_tilt_deg": 0.0,
+        "steps": 358,
+        "wall_s": 36.7
+      },
+      {
+        "id": "e009_lower_61mm",
+        "shelf": "lower",
+        "diameter_mm": 61,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 345,
+        "wall_s": 35.9
+      },
+      {
+        "id": "e010_middle_50mm",
+        "shelf": "middle",
+        "diameter_mm": 50,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.73,
+        "bottle_tilt_deg": 0.0,
+        "steps": 365,
+        "wall_s": 36.3
+      },
+      {
+        "id": "e011_upper_66mm",
+        "shelf": "upper",
+        "diameter_mm": 66,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 671,
+        "wall_s": 66.6
+      },
+      {
+        "id": "e012_lower_52mm",
+        "shelf": "lower",
+        "diameter_mm": 52,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 89.19,
+        "bottle_tilt_deg": 0.0,
+        "steps": 343,
+        "wall_s": 34.7
+      },
+      {
+        "id": "e013_middle_70mm",
+        "shelf": "middle",
+        "diameter_mm": 70,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 372,
+        "wall_s": 38.7
+      },
+      {
+        "id": "e014_upper_66mm",
+        "shelf": "upper",
+        "diameter_mm": 66,
+        "goal": "open_fridge",
+        "success": true,
+        "end_door_deg": 92.82,
+        "bottle_tilt_deg": 0.0,
+        "steps": 368,
+        "wall_s": 37.6
+      }
+    ]
+  },
+  "close_fridge": {
+    "episodes": 15,
+    "success": 15,
+    "rate": 1.0,
+    "rows": [
+      {
+        "id": "e000_lower_69mm",
+        "shelf": "lower",
+        "diameter_mm": 69,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 283,
+        "wall_s": 26.8
+      },
+      {
+        "id": "e001_middle_65mm",
+        "shelf": "middle",
+        "diameter_mm": 65,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 236,
+        "wall_s": 22.7
+      },
+      {
+        "id": "e002_upper_62mm",
+        "shelf": "upper",
+        "diameter_mm": 62,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 266,
+        "wall_s": 26.2
+      },
+      {
+        "id": "e003_lower_61mm",
+        "shelf": "lower",
+        "diameter_mm": 61,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 301,
+        "wall_s": 30.0
+      },
+      {
+        "id": "e004_middle_63mm",
+        "shelf": "middle",
+        "diameter_mm": 63,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 275,
+        "wall_s": 28.2
+      },
+      {
+        "id": "e005_upper_64mm",
+        "shelf": "upper",
+        "diameter_mm": 64,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 232,
+        "wall_s": 23.4
+      },
+      {
+        "id": "e006_lower_62mm",
+        "shelf": "lower",
+        "diameter_mm": 62,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 263,
+        "wall_s": 25.5
+      },
+      {
+        "id": "e007_middle_55mm",
+        "shelf": "middle",
+        "diameter_mm": 55,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 231,
+        "wall_s": 22.1
+      },
+      {
+        "id": "e008_upper_56mm",
+        "shelf": "upper",
+        "diameter_mm": 56,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 271,
+        "wall_s": 25.2
+      },
+      {
+        "id": "e009_lower_61mm",
+        "shelf": "lower",
+        "diameter_mm": 61,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 242,
+        "wall_s": 23.3
+      },
+      {
+        "id": "e010_middle_50mm",
+        "shelf": "middle",
+        "diameter_mm": 50,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 274,
+        "wall_s": 26.8
+      },
+      {
+        "id": "e011_upper_66mm",
+        "shelf": "upper",
+        "diameter_mm": 66,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 258,
+        "wall_s": 26.2
+      },
+      {
+        "id": "e012_lower_52mm",
+        "shelf": "lower",
+        "diameter_mm": 52,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 270,
+        "wall_s": 26.8
+      },
+      {
+        "id": "e013_middle_70mm",
+        "shelf": "middle",
+        "diameter_mm": 70,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 251,
+        "wall_s": 24.6
+      },
+      {
+        "id": "e014_upper_66mm",
+        "shelf": "upper",
+        "diameter_mm": 66,
+        "goal": "close_fridge",
+        "success": true,
+        "end_door_deg": -0.0,
+        "bottle_tilt_deg": 0.0,
+        "steps": 263,
+        "wall_s": 25.4
+      }
+    ]
+  }
+}

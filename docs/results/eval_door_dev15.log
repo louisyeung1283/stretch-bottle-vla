@@ -1,0 +1,46 @@
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+SAVED_VIDEO: /mnt/c/Users/Louia/.gemini/antigravity/scratch/stretch-bottle-vla/docs/results/videos/demo_open_fridge_e000_lower_69mm.mp4 (67 frames)
+[DOOR open_fridge  01/15] e000_lower_69mm   ok=1 deg= 91.6 steps=334 (35.9s)
+[DOOR open_fridge  02/15] e001_middle_65mm  ok=1 deg= 92.8 steps=357 (36.7s)
+[DOOR open_fridge  03/15] e002_upper_62mm   ok=1 deg= 92.8 steps=349 (34.9s)
+[DOOR open_fridge  04/15] e003_lower_61mm   ok=1 deg= 82.3 steps=305 (29.7s)
+[DOOR open_fridge  05/15] e004_middle_63mm  ok=1 deg= 92.8 steps=723 (72.2s)
+[DOOR open_fridge  06/15] e005_upper_64mm   ok=1 deg= 92.8 steps=648 (65.3s)
+[DOOR open_fridge  07/15] e006_lower_62mm   ok=1 deg= 92.5 steps=339 (32.8s)
+[DOOR open_fridge  08/15] e007_middle_55mm  ok=1 deg= 90.2 steps=372 (36.5s)
+[DOOR open_fridge  09/15] e008_upper_56mm   ok=1 deg= 89.8 steps=358 (36.7s)
+[DOOR open_fridge  10/15] e009_lower_61mm   ok=1 deg= 92.8 steps=345 (35.9s)
+[DOOR open_fridge  11/15] e010_middle_50mm  ok=1 deg= 92.7 steps=365 (36.3s)
+[DOOR open_fridge  12/15] e011_upper_66mm   ok=1 deg= 92.8 steps=671 (66.6s)
+[DOOR open_fridge  13/15] e012_lower_52mm   ok=1 deg= 89.2 steps=343 (34.7s)
+[DOOR open_fridge  14/15] e013_middle_70mm  ok=1 deg= 92.8 steps=372 (38.7s)
+[DOOR open_fridge  15/15] e014_upper_66mm   ok=1 deg= 92.8 steps=368 (37.6s)
+SAVED_VIDEO: /mnt/c/Users/Louia/.gemini/antigravity/scratch/stretch-bottle-vla/docs/results/videos/demo_close_fridge_e000_lower_69mm.mp4 (57 frames)
+[DOOR close_fridge 01/15] e000_lower_69mm   ok=1 deg= -0.0 steps=283 (26.8s)
+[DOOR close_fridge 02/15] e001_middle_65mm  ok=1 deg= -0.0 steps=236 (22.7s)
+[DOOR close_fridge 03/15] e002_upper_62mm   ok=1 deg= -0.0 steps=266 (26.2s)
+[DOOR close_fridge 04/15] e003_lower_61mm   ok=1 deg= -0.0 steps=301 (30.0s)
+[DOOR close_fridge 05/15] e004_middle_63mm  ok=1 deg= -0.0 steps=275 (28.2s)
+[DOOR close_fridge 06/15] e005_upper_64mm   ok=1 deg= -0.0 steps=232 (23.4s)
+[DOOR close_fridge 07/15] e006_lower_62mm   ok=1 deg= -0.0 steps=263 (25.5s)
+[DOOR close_fridge 08/15] e007_middle_55mm  ok=1 deg= -0.0 steps=231 (22.1s)
+[DOOR close_fridge 09/15] e008_upper_56mm   ok=1 deg= -0.0 steps=271 (25.2s)
+[DOOR close_fridge 10/15] e009_lower_61mm   ok=1 deg= -0.0 steps=242 (23.3s)
+[DOOR close_fridge 11/15] e010_middle_50mm  ok=1 deg= -0.0 steps=274 (26.8s)
+[DOOR close_fridge 12/15] e011_upper_66mm   ok=1 deg= -0.0 steps=258 (26.2s)
+[DOOR close_fridge 13/15] e012_lower_52mm   ok=1 deg= -0.0 steps=270 (26.8s)
+[DOOR close_fridge 14/15] e013_middle_70mm  ok=1 deg= -0.0 steps=251 (24.6s)
+[DOOR close_fridge 15/15] e014_upper_66mm   ok=1 deg= -0.0 steps=263 (25.4s)
+DOOR EVAL SUMMARY: {
+  "open_fridge": {
+    "episodes": 15,
+    "success": 15,
+    "rate": 1.0
+  },
+  "close_fridge": {
+    "episodes": 15,
+    "success": 15,
+    "rate": 1.0
+  }
+}
