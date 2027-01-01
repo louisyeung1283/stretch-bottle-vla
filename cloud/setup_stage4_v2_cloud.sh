@@ -11,7 +11,7 @@ S4_V1_CKPT="$WS/stage4_v1_ckpt"
 : "${HF_STAGE4_V1_REPO:?Set HF_STAGE4_V1_REPO}"
 : "${HF_TOKEN:?Set HF_TOKEN (private Hugging Face write token)}"
 
-mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch-bottle-vla" "$S4_V1_CKPT"
+mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch4-hierarchical-vla" "$S4_V1_CKPT"
 
 echo "=== 1. Creating .venv-vla and installing LeRobot 0.4.4 + transformers 4.57.1 + num2words ==="
 python3 -m venv "$VENV" --system-site-packages
@@ -64,8 +64,8 @@ tar -xf "$WS/stage4_bundle.tar" -C "$WS/" --wildcards 'data_r0/s1_*' 'data_r0/bk
 rm -f "$WS/stage4_bundle.tar"
 tar -xf "$WS/stage4_v2_delta.tar" -C "$WS/"
 rm -f "$WS/stage4_v2_delta.tar"
-rm -rf "$WS/stretch-bottle-vla/pipeline" "$WS/stretch-bottle-vla/cloud"
-mv "$WS/pipeline" "$WS/cloud" "$WS/stretch-bottle-vla/"
+rm -rf "$WS/stretch4-hierarchical-vla/pipeline" "$WS/stretch4-hierarchical-vla/cloud"
+mv "$WS/pipeline" "$WS/cloud" "$WS/stretch4-hierarchical-vla/"
 
 "$VENV/bin/python" - <<PY
 import json, os, shutil

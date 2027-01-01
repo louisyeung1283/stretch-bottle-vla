@@ -8,7 +8,7 @@ PROC="$WS/smolvla_base/processor"
 HF_DATA_REPO="${HF_DATA_REPO:?Set HF_DATA_REPO=your_user/stretch4-stage3-data-r0-v2}"
 : "${HF_TOKEN:?Set HF_TOKEN (private Hugging Face write token)}"
 
-mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch-bottle-vla"
+mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch4-hierarchical-vla"
 
 echo "=== 1. Creating .venv-vla and installing LeRobot 0.4.4 + transformers 4.57.1 + num2words ==="
 python3 -m venv "$VENV" --system-site-packages
@@ -41,7 +41,7 @@ PY
 
 echo "=== 4. Unpacking stage3_bundle.tar and freeing archive disk ==="
 tar -xf "$WS/stage3_bundle.tar" -C "$WS/"
-mv "$WS/pipeline" "$WS/cloud" "$WS/stretch-bottle-vla/"
+mv "$WS/pipeline" "$WS/cloud" "$WS/stretch4-hierarchical-vla/"
 rm -f "$WS/stage3_bundle.tar"
 
 echo "=== 5. Sanity check GPU + HF auth + disk ==="

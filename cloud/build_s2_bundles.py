@@ -7,7 +7,7 @@ from pathlib import Path
 import tarfile
 import time
 
-DEFAULT_REPO = Path.home() / "ros2_projects/stretch-bottle-vla"
+DEFAULT_REPO = Path.home() / "ros2_projects/stretch4-hierarchical-vla"
 DEFAULT_SIM = Path.home() / "ros2_projects/stretch4_mujoco/mobile_bc_teaching_v1"
 
 SIM_KIT_GLOBS = (

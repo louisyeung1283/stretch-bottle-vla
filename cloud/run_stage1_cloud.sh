@@ -6,7 +6,7 @@ STEPS="${2:-10000}"
 
 ROOT="$(pwd)"
 PROJ="$ROOT/mobile_bc_teaching_v1"
-REPO="$ROOT/stretch-bottle-vla"
+REPO="$ROOT/stretch4-hierarchical-vla"
 OUT="$ROOT/stage1_out"
 SIM_PY="$ROOT/.venv/bin/python"
 VLA_PY="$ROOT/.venv-vla/bin/python"

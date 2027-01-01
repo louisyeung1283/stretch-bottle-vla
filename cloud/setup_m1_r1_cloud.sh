@@ -11,7 +11,7 @@ M1_R0_CKPT="$WS/m1_r0_ckpt"
 : "${HF_M1_R1_REPO:?Set HF_M1_R1_REPO (e.g. user/stretch4-m1-data-r1)}"
 : "${HF_M1_R0_MODEL_REPO:?Set HF_M1_R0_MODEL_REPO (e.g. user/stretch4-smolvla-450m-m1)}"
 
-mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch-bottle-vla" "$M1_R0_CKPT"
+mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch4-hierarchical-vla" "$M1_R0_CKPT"
 
 echo "=== 1. Ensuring EGL runtime + creating .venv-vla ==="
 if ! ldconfig -p | grep -q libEGL.so.1; then
@@ -56,13 +56,13 @@ tar -xzf "$WS/m1_bundle_240.tar.gz" -C "$WS/"
 rm -f "$WS/m1_bundle_240.tar.gz"
 tar -xzf "$WS/m1_r1_delta.tar.gz" -C "$WS/"
 rm -f "$WS/m1_r1_delta.tar.gz"
-rm -rf "$WS/stretch-bottle-vla/pipeline" "$WS/stretch-bottle-vla/cloud"
-mv "$WS/pipeline" "$WS/cloud" "$WS/stretch-bottle-vla/"
+rm -rf "$WS/stretch4-hierarchical-vla/pipeline" "$WS/stretch4-hierarchical-vla/cloud"
+mv "$WS/pipeline" "$WS/cloud" "$WS/stretch4-hierarchical-vla/"
 
 RENDER_WORKERS="${RENDER_WORKERS:-8}"
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/pipeline/m1_render_qpos.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/pipeline/m1_render_qpos.py" \
     --data-dir "$WS/data_240" --models-dir "$WS/models_3mjb" --n-workers "$RENDER_WORKERS"
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/pipeline/m1_render_qpos.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/pipeline/m1_render_qpos.py" \
     --data-dir "$WS/data_r1" --models-dir "$WS/models_3mjb" --n-workers "$RENDER_WORKERS"
 
 echo "=== 5. Byte-verifying all rendered episodes + hard R1 bucket-balance audit ==="
@@ -89,7 +89,7 @@ for label, root in (("data_240", Path("$WS/data_240")), ("data_r1", Path("$WS/da
     assert n_ep >= 50 and not bad, f"{label} verification failed: n_ep={n_ep} bad={bad[:5]}"
 PY
 
-"$VENV/bin/python" "$WS/stretch-bottle-vla/pipeline/m1_train_vla.py" \
+"$VENV/bin/python" "$WS/stretch4-hierarchical-vla/pipeline/m1_train_vla.py" \
     --data-dirs "$WS/data_240" "$WS/data_r1" \
     --r1-weight 0.45 \
     --base-model "$BASE" \

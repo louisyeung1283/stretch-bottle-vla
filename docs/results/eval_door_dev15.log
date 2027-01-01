@@ -1,6 +1,6 @@
 Reducing the number of VLM layers to 16 ...
 Loading weights from local directory
-SAVED_VIDEO: /mnt/c/Users/Louia/.gemini/antigravity/scratch/stretch-bottle-vla/docs/results/videos/demo_open_fridge_e000_lower_69mm.mp4 (67 frames)
+SAVED_VIDEO: docs/results/videos/demo_open_fridge_e000_lower_69mm.mp4 (67 frames)
 [DOOR open_fridge  01/15] e000_lower_69mm   ok=1 deg= 91.6 steps=334 (35.9s)
 [DOOR open_fridge  02/15] e001_middle_65mm  ok=1 deg= 92.8 steps=357 (36.7s)
 [DOOR open_fridge  03/15] e002_upper_62mm   ok=1 deg= 92.8 steps=349 (34.9s)
@@ -16,7 +16,7 @@ SAVED_VIDEO: /mnt/c/Users/Louia/.gemini/antigravity/scratch/stretch-bottle-vla/d
 [DOOR open_fridge  13/15] e012_lower_52mm   ok=1 deg= 89.2 steps=343 (34.7s)
 [DOOR open_fridge  14/15] e013_middle_70mm  ok=1 deg= 92.8 steps=372 (38.7s)
 [DOOR open_fridge  15/15] e014_upper_66mm   ok=1 deg= 92.8 steps=368 (37.6s)
-SAVED_VIDEO: /mnt/c/Users/Louia/.gemini/antigravity/scratch/stretch-bottle-vla/docs/results/videos/demo_close_fridge_e000_lower_69mm.mp4 (57 frames)
+SAVED_VIDEO: docs/results/videos/demo_close_fridge_e000_lower_69mm.mp4 (57 frames)
 [DOOR close_fridge 01/15] e000_lower_69mm   ok=1 deg= -0.0 steps=283 (26.8s)
 [DOOR close_fridge 02/15] e001_middle_65mm  ok=1 deg= -0.0 steps=236 (22.7s)
 [DOOR close_fridge 03/15] e002_upper_62mm   ok=1 deg= -0.0 steps=266 (26.2s)

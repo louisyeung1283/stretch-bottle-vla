@@ -12,7 +12,7 @@ SKILL1_CKPT="$WS/skill1_m1_r0"
 : "${HF_DOOR_DATA_REPO:?Set HF_DOOR_DATA_REPO (e.g. user/stretch4-s2-door-data)}"
 : "${HF_SKILL1_MODEL_REPO:?Set HF_SKILL1_MODEL_REPO (e.g. user/stretch4-smolvla-450m-m1)}"
 
-mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch-bottle-vla" "$SKILL1_CKPT"
+mkdir -p "$WS/outputs" "$WS/smolvla_base" "$WS/stretch4-hierarchical-vla" "$SKILL1_CKPT"
 
 echo "=== 1. Ensuring EGL runtime + creating .venv-vla ==="
 if ! ldconfig -p | grep -q libEGL.so.1; then
@@ -57,22 +57,22 @@ tar -xzf "$WS/s2_place_bundle.tar.gz" -C "$WS/"
 rm -f "$WS/s2_place_bundle.tar.gz"
 tar -xzf "$WS/s2_door_bundle.tar.gz" -C "$WS/"
 rm -f "$WS/s2_door_bundle.tar.gz"
-rm -rf "$WS/stretch-bottle-vla/pipeline" "$WS/stretch-bottle-vla/sim_door" "$WS/stretch-bottle-vla/cloud"
-mv "$WS/pipeline" "$WS/sim_door" "$WS/cloud" "$WS/stretch-bottle-vla/"
+rm -rf "$WS/stretch4-hierarchical-vla/pipeline" "$WS/stretch4-hierarchical-vla/sim_door" "$WS/stretch4-hierarchical-vla/cloud"
+mv "$WS/pipeline" "$WS/sim_door" "$WS/cloud" "$WS/stretch4-hierarchical-vla/"
 
 RENDER_WORKERS="${RENDER_WORKERS:-8}"
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/pipeline/m1_render_qpos.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/pipeline/m1_render_qpos.py" \
     --data-dir "$WS/data_s2_place" --models-dir "$WS/models_3mjb" --n-workers "$RENDER_WORKERS" --keep-qpos
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/sim_door/s2_render_door_qpos.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/sim_door/s2_render_door_qpos.py" \
     --data-dir "$WS/data_door_240" --project-root "$WS/sim_kit/mobile_bc_teaching_v1" --n-workers "$RENDER_WORKERS" --keep-qpos
 
 echo "=== 4b. GATE 1: Hard Pixel-Parity Check (abs_diff <= 2.0 on all 3 cameras, both datasets) ==="
 mkdir -p "$WS/models_eval_cache"
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/pipeline/s2_verify_pixel_parity.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/pipeline/s2_verify_pixel_parity.py" \
     --mode place --data-dir "$WS/data_s2_place" \
     --project-root "$WS/sim_kit/mobile_bc_teaching_v1" \
     --models-dir "$WS/models_eval_cache" --episodes 3 --max-abs-diff 2.0
-MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch-bottle-vla/pipeline/s2_verify_pixel_parity.py" \
+MUJOCO_GL=egl "$VENV/bin/python" -u "$WS/stretch4-hierarchical-vla/pipeline/s2_verify_pixel_parity.py" \
     --mode door --data-dir "$WS/data_door_240" \
     --project-root "$WS/sim_kit/mobile_bc_teaching_v1" \
     --episodes 3 --max-abs-diff 2.0
@@ -101,10 +101,10 @@ for label, root, min_n in (("data_s2_place", Path("$WS/data_s2_place"), 200), ("
     assert n_ep >= min_n and not bad, f"{label} verification failed: n_ep={n_ep} bad={bad[:5]}"
 PY
 
-"$VENV/bin/python" "$WS/stretch-bottle-vla/pipeline/s2_train_skill.py" \
+"$VENV/bin/python" "$WS/stretch4-hierarchical-vla/pipeline/s2_train_skill.py" \
     --skill-mode place_counter --data-dir "$WS/data_s2_place" \
     --base-model "$BASE" --processor "$PROC" --output "$WS/outputs/audit_place" --audit-only
-"$VENV/bin/python" "$WS/stretch-bottle-vla/pipeline/s2_train_skill.py" \
+"$VENV/bin/python" "$WS/stretch4-hierarchical-vla/pipeline/s2_train_skill.py" \
     --skill-mode fridge_door --data-dir "$WS/data_door_240" \
     --base-model "$BASE" --processor "$PROC" --output "$WS/outputs/audit_door" --audit-only
 

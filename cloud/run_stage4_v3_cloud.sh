@@ -3,7 +3,7 @@ set -euo pipefail
 
 STEPS="${1:-6000}"
 WS="${STAGE4_WS:-/workspace/stage4_cloud}"
-REPO="$WS/stretch-bottle-vla"
+REPO="$WS/stretch4-hierarchical-vla"
 DATA_BASE="$WS/data_v3_base"
 DATA_DAGGER="$WS/data_v3_dagger"
 BASE="$WS/smolvla_base/base"

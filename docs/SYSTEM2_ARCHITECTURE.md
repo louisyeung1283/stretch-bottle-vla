@@ -2,7 +2,7 @@
 
 Design, controlled ablations, empirical results, and reproducibility details for the 4-skill Stretch 4 mobile manipulation system in MuJoCo.
 
-![System 2 + System 1 Architecture](assets/architecture.svg)
+![Stretch 4 Hierarchical VLA Architecture](assets/architecture.png)
 
 ---
 
@@ -51,7 +51,7 @@ Source JSONs: [eval_chain4_v2_dev15.json](results/eval_chain4_v2_dev15.json), [e
 
 ## 2. Core Methodology & Key Ideas
 
-![Key Ideas & Empirical Progression](assets/training_methodology.svg)
+![Key Engineering Principles & Empirical Benchmark Progression](assets/methodology.png)
 
 ### Zero-Cheat Onboard Sensing Contract
 Every inter-skill handoff detector (`pipeline/s2_handoff.py`), the transit grip regulator (`_onboard_strain_guard`), and both seam trims (`_onboard_ready_trim_step`, `_onboard_counter_backup_step`) consume **only** the 10-dim onboard state vector:

@@ -3,7 +3,7 @@ set -euo pipefail
 
 ROOT="$(pwd)"
 PROJ="$ROOT/mobile_bc_teaching_v1"
-REPO="$ROOT/stretch-bottle-vla"
+REPO="$ROOT/stretch4-hierarchical-vla"
 export MUJOCO_GL=egl
 export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 

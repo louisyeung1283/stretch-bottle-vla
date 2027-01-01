@@ -32,8 +32,8 @@ from train_stage2a_rl import build_eval_cases
 DEFAULT_PROJECT_ROOT = Path.home() / "ros2_projects/stretch4_mujoco/mobile_bc_teaching_v1"
 DEFAULT_MODELS_DIR = DEFAULT_PROJECT_ROOT / "full_task_demos_v1/outputs/spread_v1/demos/models"
 DEFAULT_REGION_PATH = DEFAULT_PROJECT_ROOT / "full_task_demos_v1/outputs/spread_v1/region.json"
-DEFAULT_BC_MODEL = Path.home() / "ros2_projects/stretch-bottle-vla/outputs/stage2a_v3b_gate0_all3/bc_model.zip"
-DEFAULT_RL_MODEL = Path.home() / "ros2_projects/stretch-bottle-vla/outputs/stage2a_v3b_contact_res_ppo_all3_polish/final_model.zip"
+DEFAULT_BC_MODEL = Path.home() / "ros2_projects/stretch4-hierarchical-vla/outputs/stage2a_v3b_gate0_all3/bc_model.zip"
+DEFAULT_RL_MODEL = Path.home() / "ros2_projects/stretch4-hierarchical-vla/outputs/stage2a_v3b_contact_res_ppo_all3_polish/final_model.zip"
 DEFAULT_ALPHA = np.array([0.08, 0.08, 0.04, 0.60, 0.60, 0.50], dtype=np.float32)
 
 MARKER_XY = np.array([1.5, 0.0], dtype=np.float64)

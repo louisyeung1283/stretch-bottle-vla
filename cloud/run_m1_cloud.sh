@@ -3,7 +3,7 @@ set -euo pipefail
 
 STEPS="${1:-15000}"
 WS="${M1_WS:-/workspace/m1_cloud}"
-REPO="$WS/stretch-bottle-vla"
+REPO="$WS/stretch4-hierarchical-vla"
 DATA="$WS/data_240"
 BASE="$WS/smolvla_base/base"
 PROC="$WS/smolvla_base/processor"

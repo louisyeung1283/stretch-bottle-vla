@@ -6,7 +6,7 @@ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 export TOKENIZERS_PARALLELISM=false
 
 WIN_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-WSL_REPO="$HOME/ros2_projects/stretch-bottle-vla"
+WSL_REPO="$HOME/ros2_projects/stretch4-hierarchical-vla"
 SIM_ROOT="$HOME/ros2_projects/stretch4_mujoco/mobile_bc_teaching_v1"
 VLA_PY="$SIM_ROOT/full_task_demos_v1/.venv-vla/bin/python"
 SIM_SITE="$HOME/ros2_projects/stretch4_mujoco/.venv/lib/python3.12/site-packages"

@@ -7,7 +7,7 @@ STEPS_B1="${3:-4000}"
 STEPS_B2="${4:-3500}"
 
 WS="${S2_WS:-/workspace/s2_cloud}"
-REPO="$WS/stretch-bottle-vla"
+REPO="$WS/stretch4-hierarchical-vla"
 SIM_ROOT="$WS/sim_kit/mobile_bc_teaching_v1"
 MODELS_EVAL="$WS/models_eval_cache"
 REGION="$SIM_ROOT/full_task_demos_v1/outputs/spread_v1/region.json"

@@ -1,19 +1,19 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-OUT="${1:-$HOME/ros2_projects/stretch-bottle-vla/stretch4_cloud_bundle.tar.gz}"
+OUT="${1:-$HOME/ros2_projects/stretch4-hierarchical-vla/stretch4_cloud_bundle.tar.gz}"
 STAGE=$(mktemp -d)
 trap 'rm -rf "$STAGE"' EXIT
 
-REPO="$HOME/ros2_projects/stretch-bottle-vla"
+REPO="$HOME/ros2_projects/stretch4-hierarchical-vla"
 PROJ="$HOME/ros2_projects/stretch4_mujoco/mobile_bc_teaching_v1"
 
-mkdir -p "$STAGE/workspace/stretch-bottle-vla" \
+mkdir -p "$STAGE/workspace/stretch4-hierarchical-vla" \
          "$STAGE/workspace/mobile_bc_teaching_v1/full_task_demos_v1/outputs/spread_v1" \
          "$STAGE/workspace/mobile_bc_teaching_v1/cap_perception_v1"
 
 rsync -a --exclude='__pycache__' --exclude='*.pyc' --exclude='*.Zone.Identifier' \
-  "$REPO/pipeline" "$REPO/cloud" "$REPO/PLAN.md" "$STAGE/workspace/stretch-bottle-vla/"
+  "$REPO/pipeline" "$REPO/cloud" "$REPO/PLAN.md" "$STAGE/workspace/stretch4-hierarchical-vla/"
 
 rsync -a --exclude='__pycache__' --exclude='*.Zone.Identifier' --exclude='*.pyc' \
   "$PROJ"/*.py "$STAGE/workspace/mobile_bc_teaching_v1/"
@@ -56,7 +56,7 @@ rsync -a --exclude='__pycache__' --exclude='*.pyc' --exclude='*.Zone.Identifier'
 cp "$PROJ/full_task_demos_v1/outputs/spread_v1/region.json" \
   "$STAGE/workspace/mobile_bc_teaching_v1/full_task_demos_v1/outputs/spread_v1/region.json"
 cp "$PROJ/full_task_demos_v1/checkpoints/smolvla_base/pins.json" \
-  "$STAGE/workspace/stretch-bottle-vla/cloud/smolvla_pins.json"
+  "$STAGE/workspace/stretch4-hierarchical-vla/cloud/smolvla_pins.json"
 
 tar -czf "$OUT" -C "$STAGE" workspace
 ls -lh "$OUT"

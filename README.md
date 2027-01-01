@@ -68,7 +68,7 @@ All rollouts execute **closed-loop from raw RGB pixels (`overview`, `fridge`, `w
 ## Architecture
 
 <p align="center">
-  <img src="docs/assets/architecture.svg" alt="System 2 + System 1 Hierarchical Pure-Vision VLA Architecture" width="100%"/>
+  <img src="docs/assets/architecture.png" alt="Stretch 4 Hierarchical VLA Architecture" width="100%"/>
 </p>
 
 The system separates long-horizon language reasoning (**System 2**), visual-motor skill execution (**System 1**, 4 Hz flow-matching chunks), and high-rate tactile/odometry compliance (**20 Hz onboard layer**):
@@ -100,7 +100,7 @@ Every evaluation enforces unmodified MuJoCo physics and task contracts (`<= 8.0 
 ## Key Ideas & Methodology
 
 <p align="center">
-  <img src="docs/assets/training_methodology.svg" alt="Key Ideas and Empirical Progression" width="100%"/>
+  <img src="docs/assets/methodology.png" alt="Key Engineering Principles and Empirical Benchmark Progression" width="100%"/>
 </p>
 
 1. **Causal-Confusion Fix & Contact-Phase Residual PPO:** Masking 11 action-echo state channels and focusing Residual PPO strictly on contact/extraction lifted 3-shelf state retrieval from `68.3%` (BC) to **`95.0%` (`57/60`)**, matching the privileged scripted oracle before visual distillation.
@@ -120,7 +120,7 @@ pipeline/      RL teachers (Stage 2), RL-to-VLA distillation (Stage 3/M1), Syste
 sim_door/      Non-destructive MjSpec articulated hinged glass fridge env, door teachers,
                parallel hardware-EGL qpos renderer (mj_forward), and 4-skill oracle test
 cloud/         Compact qpos bundle packer, automated training pipelines, local eval scripts
-docs/          Architecture report (SYSTEM2_ARCHITECTURE.md), vector diagrams (docs/assets/),
+docs/          Architecture report (SYSTEM2_ARCHITECTURE.md), diagrams (docs/assets/),
                verified benchmark JSONs (docs/results/), and HD 3-cam demos (docs/results/videos/)
 JOURNAL.md     Full chronological engineering journal across Stages 0–4 and System 2
 ```
